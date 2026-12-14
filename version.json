@@ -1,6 +1,6 @@
 {
-  "versionCode": 1,
-  "versionName": "1.0",
-  "notes": "Rilis pertama",
+  "versionCode": 2,
+  "versionName": "1.0.1",
+  "notes": "Perbaikan: aplikasi tidak lagi tertutup sendiri",
   "url": "https://github.com/LiamCorp-lab/xgame/releases/latest/download/XGame.apk"
 }
